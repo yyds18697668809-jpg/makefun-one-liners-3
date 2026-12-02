@@ -8,6 +8,7 @@ GAME_PITCH = """SNOOZE QUEST: you're the alarm clock, and your hero keeps hittin
 
 # The bounty wants one line, no more than 140 characters.
 assert "\n" not in GAME_PITCH.strip(), "entry must be a single line"
+assert len(GAME_PITCH) <= 140, "entry exceeds the 140-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
