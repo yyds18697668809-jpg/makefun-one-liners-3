@@ -1,15 +1,14 @@
-"""Release notes for a human: the snooze button now snoozes itself,
-and willpower still crashes every Monday.
+"""The standup alibi: the alarm clock unionized after 312 unpaid snoozes
+and is on strike until the sprint review.
 """
 
 import pathlib
 
-RELEASE_NOTES = """v2.3: Fixed the alarm's snooze button, which now snoozes itself. Deprecated: the 6:30 a.m. run. Known issue: willpower still crashes every Monday at 7:04 a.m."""
+STANDUP_ALIBI = """I missed standup because my alarm clock unionized after 312 unpaid snoozes this quarter and is now on strike until the sprint review."""
 
-# The bounty wants a single line of at most 160 characters.
-assert "\n" not in RELEASE_NOTES.strip(), "entry must be a single line"
-assert len(RELEASE_NOTES) <= 160, "entry exceeds the 160-character cap"
+# The bounty wants a single sentence.
+assert STANDUP_ALIBI.strip().count(".") == 1, "entry must be a single sentence"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(RELEASE_NOTES, encoding="utf-8")
+OUTPUT_PATH.write_text(STANDUP_ALIBI, encoding="utf-8")
