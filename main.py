@@ -6,8 +6,9 @@ import pathlib
 
 DINNER_TABLE = """Pineapple on pizza is fine. The real crime is eating it with a knife and fork, then lecturing everyone else about tradition."""
 
-# The bounty wants a single line.
+# The bounty wants a single line of at most 180 characters, about 25 words.
 assert "\n" not in DINNER_TABLE.strip(), "entry must be a single line"
+assert len(DINNER_TABLE) <= 180, "entry exceeds the 180-character cap"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
