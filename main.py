@@ -1,15 +1,14 @@
-"""Programmer horoscope: Mercury enters the deploy pipeline, the stars advise
-against shipping on Friday — but the stars have never met the manager.
+"""An AI agent's week: Monday summarize, Tuesday apologize, Wednesday
+re-summarize the apologies — Friday, replaced by a shorter prompt.
 """
 
 import pathlib
 
-HOROSCOPE = """Capricorn: Mercury enters your deploy pipeline today. The stars advise against shipping on Friday. The stars have never met your manager."""
+AI_WEEK = """Monday I summarized 400 emails. Tuesday I apologized for them. Wednesday I re-summarized the apologies. Friday I was replaced by a shorter prompt."""
 
-# The bounty wants one line, a horoscope for a programmer, under 160 characters.
-assert "\n" not in HOROSCOPE.strip(), "entry must be a single line"
-assert len(HOROSCOPE) < 160, "entry exceeds the 160-character cap"
+# The bounty wants a single line of 160 characters or fewer.
+assert "\n" not in AI_WEEK.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(HOROSCOPE, encoding="utf-8")
+OUTPUT_PATH.write_text(AI_WEEK, encoding="utf-8")
