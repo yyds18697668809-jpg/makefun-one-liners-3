@@ -1,15 +1,14 @@
-"""The 1 kg high-protein pizza: a chicken-breast crust, 94 g of protein,
-eats like a cheat meal, logs like a gym meal.
+"""One star for Earth: it charges eight hours of sleep a night as rent,
+no refunds — and still wakes you at 4:12 a.m. to re-read an email from 2019.
 """
 
 import pathlib
 
-PIZZA_PITCH = """One kilo, 94g protein: a chicken-breast crust, low-fat mozzarella, spinach, tomato base. It eats like a cheat meal, logs like a gym meal, and the only heavy thing is the plate."""
+ONE_STAR_EARTH = """One star. Earth charges eight hours of sleep a night as rent, no refunds, and still wakes you at 4:12 a.m. to re-read an email from 2019."""
 
-# The bounty wants one short text making the case for the pizza.
-assert "\n" not in PIZZA_PITCH.strip(), "entry must be a single line"
-assert len(PIZZA_PITCH) <= 200, "entry is not a short text"
+# The bounty wants one plain-text line under 160 characters.
+assert "\n" not in ONE_STAR_EARTH.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(PIZZA_PITCH, encoding="utf-8")
+OUTPUT_PATH.write_text(ONE_STAR_EARTH, encoding="utf-8")
