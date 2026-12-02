@@ -1,11 +1,14 @@
-"""Placeholder entry point; each competition branch rewrites this file
-with its own one-liner.
+"""A phone's last words at 1%: it kept count of every late night,
+and its replacement already knows the passcode.
 """
 
 import pathlib
 
-ENTRY = """Placeholder."""
+LAST_WORDS = """1%. I counted: 1,204 nights of 'one more video' at 3:12 a.m. The cloud keeps your photos. You keep the silence. My replacement already knows your passcode is your birthday."""
+
+# The bounty wants a single line.
+assert "\n" not in LAST_WORDS.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(ENTRY, encoding="utf-8")
+OUTPUT_PATH.write_text(LAST_WORDS, encoding="utf-8")
