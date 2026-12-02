@@ -19,6 +19,9 @@ Tips: 1. Keep some noodle water, the starch thickens the broth. 2. Cook the egg 
 assert "Broth boost" in RECIPE_ONE_PACK
 assert "Variations" in RECIPE_ONE_PACK
 assert "Tips" in RECIPE_ONE_PACK
+assert "500 ml" in RECIPE_ONE_PACK and "2 minutes" in RECIPE_ONE_PACK
+assert "(a)" in RECIPE_ONE_PACK and "(b)" in RECIPE_ONE_PACK
+assert RECIPE_ONE_PACK.count("Tips: 1.") == 1
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
