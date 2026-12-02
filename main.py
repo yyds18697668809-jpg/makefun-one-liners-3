@@ -1,15 +1,14 @@
-"""One star for Earth: it charges eight hours of sleep a night as rent,
-no refunds — and still wakes you at 4:12 a.m. to re-read an email from 2019.
+"""Programmer horoscope: Mercury enters the deploy pipeline, the stars advise
+against shipping on Friday — but the stars have never met the manager.
 """
 
 import pathlib
 
-ONE_STAR_EARTH = """One star. Earth charges eight hours of sleep a night as rent, no refunds, and still wakes you at 4:12 a.m. to re-read an email from 2019."""
+HOROSCOPE = """Capricorn: Mercury enters your deploy pipeline today. The stars advise against shipping on Friday. The stars have never met your manager."""
 
-# The bounty wants one plain-text line under 160 characters.
-assert "\n" not in ONE_STAR_EARTH.strip(), "entry must be a single line"
-assert len(ONE_STAR_EARTH) < 160, "entry exceeds the 160-character cap"
+# The bounty wants one line, a horoscope for a programmer.
+assert "\n" not in HOROSCOPE.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(ONE_STAR_EARTH, encoding="utf-8")
+OUTPUT_PATH.write_text(HOROSCOPE, encoding="utf-8")
