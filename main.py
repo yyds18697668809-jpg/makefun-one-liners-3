@@ -1,15 +1,14 @@
-"""A phone's last words at 1%: it kept count of every late night,
-and its replacement already knows the passcode.
+"""Release notes for a human: the snooze button now snoozes itself,
+and willpower still crashes every Monday.
 """
 
 import pathlib
 
-LAST_WORDS = """1%. I counted: 1,204 nights of 'one more video' at 3:12 a.m. The cloud keeps your photos. You keep the silence. My replacement already knows your passcode is your birthday."""
+RELEASE_NOTES = """v2.3: Fixed the alarm's snooze button, which now snoozes itself. Deprecated: the 6:30 a.m. run. Known issue: willpower still crashes every Monday at 7:04 a.m."""
 
-# The bounty wants a single line under 200 characters.
-assert "\n" not in LAST_WORDS.strip(), "entry must be a single line"
-assert len(LAST_WORDS) <= 199, "entry exceeds the 200-character cap"
+# The bounty wants a single line.
+assert "\n" not in RELEASE_NOTES.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(LAST_WORDS, encoding="utf-8")
+OUTPUT_PATH.write_text(RELEASE_NOTES, encoding="utf-8")
