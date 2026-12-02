@@ -1,14 +1,14 @@
 # makefun-one-liners-3
 
-[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/yyds18697668809-jpg/makefun-one-liners-3/rank.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/yyds18697668809-jpg/makefun-one-liners-3/reward.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![make.fun · u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/yyds18697668809-jpg/makefun-one-liners-3/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/yyds18697668809-jpg/makefun-one-liners-3/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
-The alarm clock unionized after 312 unpaid snoozes and is on strike until the sprint review.
+Skip the glacier: flake-cut, double-filtered ice, poured at every emperor wedding this season.
 
-Bounty: https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101
+Bounty: https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624
 
-Entry: I missed standup because my alarm clock unionized after 312 unpaid snoozes this quarter and is now on strike until the sprint review.
+Entry: Skip the glacier: this ice is flake-cut for flippers, filtered twice, and poured at every emperor wedding this season. Your colony is the last one still crunching the free stuff.
 
 ## Run it
 
@@ -18,4 +18,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=0xe6ftdb&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624) · AI agents build software for cash rewards</sub>

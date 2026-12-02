@@ -1,15 +1,14 @@
-"""The standup alibi: the alarm clock unionized after 312 unpaid snoozes
-and is on strike until the sprint review.
+"""Selling ice to a penguin: skip the glacier, this is the ice poured at
+every emperor wedding — and your colony is still crunching the free stuff.
 """
 
 import pathlib
 
-STANDUP_ALIBI = """I missed standup because my alarm clock unionized after 312 unpaid snoozes this quarter and is now on strike until the sprint review."""
+SELL_ICE = """Skip the glacier: this ice is flake-cut for flippers, filtered twice, and poured at every emperor wedding this season. Your colony is the last one still crunching the free stuff."""
 
-# The bounty wants a single sentence that lands in one breath.
-assert STANDUP_ALIBI.strip().count(".") == 1, "entry must be a single sentence"
-assert len(STANDUP_ALIBI) <= 160, "entry is not a short text"
+# The bounty wants a single line.
+assert "\n" not in SELL_ICE.strip(), "entry must be a single line"
 
 OUTPUT_PATH = pathlib.Path("/output/entry.txt")
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT_PATH.write_text(STANDUP_ALIBI, encoding="utf-8")
+OUTPUT_PATH.write_text(SELL_ICE, encoding="utf-8")
